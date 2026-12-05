@@ -1015,8 +1015,14 @@
     },
     {
      "confidence": 0.7,
-     "evidence": "$-44,037 realized over 693 closes",
+     "evidence": "$-70,362 realized over 727 closes",
      "name": "unprofitable",
+     "source": "observed"
+    },
+    {
+     "confidence": 0.6,
+     "evidence": "15.1x account leverage",
+     "name": "high_leverage",
      "source": "observed"
     }
    ],
@@ -1025,45 +1031,44 @@
    "notes": "Leaderboard snapshot: account value $6,930,000; unrealized PnL $561,400. Also listed by bizyugoscan on 2026-09-09 - two independent sources naming the same account",
    "observed": {
     "components": {
-     "activity": 0.4856,
-     "capital_scale": 0.6496,
-     "diversification": 0.2902,
-     "realized_performance": 0.2633,
-     "risk_control": 0.7077
+     "activity": 0.4843,
+     "capital_scale": 0.5538,
+     "diversification": 0.25,
+     "realized_performance": 0.2189,
+     "risk_control": 0.3285
     },
     "concentration": 1.0,
-    "equity": 35239.47,
+    "equity": 7529.95,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 9.384,
+    "leverage": 15.072,
     "net_bias": 1.0,
-    "notional": 330681.75,
+    "notional": 113489.28,
     "position_count": 1,
     "positions": [
      {
       "coin": "HYPE",
       "direction": "long",
-      "entry_px": 62.1917,
+      "entry_px": 60.9954,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 59.196911775,
-      "notional": 330681.75,
-      "roe": 0.1278679563,
-      "size": 5250.0,
-      "unrealized_pnl": 4174.9754
+      "liquidation_px": 58.0917365088,
+      "notional": 113489.28,
+      "roe": -0.3092763673,
+      "size": 1920.0,
+      "unrealized_pnl": -3621.974331
      }
     ],
-    "realized_pnl": -44037.06,
-    "smart_score": 47.5,
-    "tier": "candidate",
+    "realized_pnl": -70361.63,
+    "smart_score": 37.7,
+    "tier": "archive",
     "top_coins": [
      "ETH",
      "HYPE",
-     "BTC",
-     "PUMP"
+     "BTC"
     ],
-    "unrealized_pnl": 4174.98,
-    "win_rate": 0.316
+    "unrealized_pnl": -3621.97,
+    "win_rate": 0.2627
    },
    "resolved": true,
    "source": null
@@ -1088,13 +1093,13 @@
     },
     {
      "confidence": 0.7,
-     "evidence": "long/short balanced (net bias -0.15)",
-     "name": "market_neutral",
+     "evidence": "$-111,380 realized over 1820 closes",
+     "name": "unprofitable",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 23 markets",
+     "evidence": "2000 fills across 40 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -1104,20 +1109,20 @@
    "notes": "Leaderboard snapshot: account value $16,490,000; unrealized PnL $-1,840,000",
    "observed": {
     "components": {
-     "activity": 0.5926,
-     "capital_scale": 0.8903,
-     "diversification": 0.877,
-     "realized_performance": 0.8823,
+     "activity": 0.6853,
+     "capital_scale": 0.8893,
+     "diversification": 0.8895,
+     "realized_performance": 0.1648,
      "risk_control": 1.0
     },
-    "concentration": 0.246,
-    "equity": 1706869.16,
+    "concentration": 0.221,
+    "equity": 1677918.16,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 4.107,
-    "net_bias": -0.154,
-    "notional": 7010479.62,
-    "position_count": 114,
+    "leverage": 3.486,
+    "net_bias": -0.211,
+    "notional": 5849943.01,
+    "position_count": 115,
     "positions": [
      {
       "coin": "ETH",
@@ -1125,59 +1130,47 @@
       "entry_px": 1684.91,
       "leverage": 25.0,
       "leverage_type": "cross",
-      "liquidation_px": 310.8862944632,
-      "notional": 1723873.2336,
-      "roe": -2.0314509834,
-      "size": 1113.6132,
-      "unrealized_pnl": -152467.792943
+      "liquidation_px": null,
+      "notional": 1292430.38496,
+      "roe": -4.6309921896,
+      "size": 941.4557,
+      "unrealized_pnl": -293840.282948
      },
      {
       "coin": "BTC",
       "direction": "short",
-      "entry_px": 60478.8,
+      "entry_px": 58862.0,
       "leverage": 40.0,
       "leverage_type": "cross",
-      "liquidation_px": 111091.4570989308,
-      "notional": 1060937.178,
-      "roe": 7.4438266695,
-      "size": -21.55325,
-      "unrealized_pnl": 242578.646453
+      "liquidation_px": 98923.2575869042,
+      "notional": 1088307.14234,
+      "roe": 10.1818033108,
+      "size": -24.80246,
+      "unrealized_pnl": 371616.344896
      },
      {
       "coin": "HYPE",
       "direction": "short",
-      "entry_px": 62.886,
+      "entry_px": 62.9246,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 208.3299815071,
-      "notional": 557234.02147,
-      "roe": -0.0160504478,
-      "size": -8846.81,
-      "unrealized_pnl": -892.95233
+      "liquidation_px": 251.762232979,
+      "notional": 403914.84951,
+      "roe": 0.6063829564,
+      "size": -6833.39,
+      "unrealized_pnl": 26073.777486
      },
      {
       "coin": "PAXG",
       "direction": "short",
-      "entry_px": 3593.205,
+      "entry_px": 3593.254,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 17228.1655758476,
-      "notional": 357349.0059,
-      "roe": -0.4271809615,
-      "size": -95.377,
-      "unrealized_pnl": -14639.881335
-     },
-     {
-      "coin": "ASTER",
-      "direction": "long",
-      "entry_px": 0.535566,
-      "leverage": 5.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 354896.59902,
-      "roe": -1.2699285017,
-      "size": 888263.0,
-      "unrealized_pnl": -120826.988561
+      "liquidation_px": 17566.1909689073,
+      "notional": 359392.6413,
+      "roe": -0.4838111871,
+      "size": -95.403,
+      "unrealized_pnl": -16585.397935
      },
      {
       "coin": "XMR",
@@ -1186,22 +1179,22 @@
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 337824.0002,
-      "roe": -1.8533024248,
+      "notional": 292949.30864,
+      "roe": -2.2712925115,
       "size": 1064.264,
-      "unrealized_pnl": -198967.337591
+      "unrealized_pnl": -243842.029151
      },
      {
-      "coin": "XPL",
-      "direction": "short",
-      "entry_px": 0.070382,
+      "coin": "ASTER",
+      "direction": "long",
+      "entry_px": 0.535566,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 0.2307924753,
-      "notional": 317534.664846,
-      "roe": 1.7529540708,
-      "size": -6947178.0,
-      "unrealized_pnl": 171424.641196
+      "liquidation_px": null,
+      "notional": 264956.98905,
+      "roe": -1.7693065956,
+      "size": 765661.0,
+      "unrealized_pnl": -145105.118186
      },
      {
       "coin": "XRP",
@@ -1209,11 +1202,11 @@
       "entry_px": 0.937364,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 4.8329082608,
-      "notional": 253381.4481,
-      "roe": 3.3639932633,
-      "size": -324973.0,
-      "unrealized_pnl": 51236.663819
+      "liquidation_px": 5.1011828571,
+      "notional": 219713.64108,
+      "roe": 4.7517140247,
+      "size": -307438.0,
+      "unrealized_pnl": 68467.786571
      },
      {
       "coin": "CASHCAT",
@@ -1221,11 +1214,23 @@
       "entry_px": 0.104315,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 0.2843638559,
-      "notional": 228722.566912,
-      "roe": 1.6503991535,
+      "liquidation_px": 0.2847721316,
+      "notional": 203124.823104,
+      "roe": 1.801441253,
       "size": -4873904.0,
-      "unrealized_pnl": 279700.128971
+      "unrealized_pnl": 305297.872779
+     },
+     {
+      "coin": "XPL",
+      "direction": "short",
+      "entry_px": 0.070382,
+      "leverage": 5.0,
+      "leverage_type": "cross",
+      "liquidation_px": 0.2173873458,
+      "notional": 181190.8781,
+      "roe": 3.1316361183,
+      "size": -6889387.0,
+      "unrealized_pnl": 303700.956614
      },
      {
       "coin": "LIT",
@@ -1233,11 +1238,11 @@
       "entry_px": 2.564148,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 16.2497879724,
-      "notional": 198104.8509,
-      "roe": 0.5963943083,
+      "liquidation_px": 16.3312335456,
+      "notional": 175989.8826,
+      "roe": 1.0879804549,
       "size": -87723.0,
-      "unrealized_pnl": 26829.969299
+      "unrealized_pnl": 48944.937599
      },
      {
       "coin": "LINK",
@@ -1245,11 +1250,11 @@
       "entry_px": 8.96867,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 75.8671731373,
-      "notional": 156420.80583,
-      "roe": 0.8255073068,
-      "size": -19010.1,
-      "unrealized_pnl": 14074.513161
+      "liquidation_px": 78.5422023698,
+      "notional": 134765.30592,
+      "roe": 1.8676907853,
+      "size": -18477.2,
+      "unrealized_pnl": 30950.608665
      },
      {
       "coin": "kPEPE",
@@ -1258,24 +1263,24 @@
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 125238.532562,
-      "roe": -0.9072079133,
+      "notional": 107113.478758,
+      "roe": -2.2231555089,
       "size": 39923026.0,
-      "unrealized_pnl": -12495.324506
+      "unrealized_pnl": -30620.37831
      }
     ],
-    "realized_pnl": 64526.35,
-    "smart_score": 84.3,
-    "tier": "elite",
+    "realized_pnl": -111380.14,
+    "smart_score": 68.4,
+    "tier": "watch",
     "top_coins": [
-     "@107",
-     "STRK",
-     "@206",
-     "@156",
-     "@267"
+     "@142",
+     "ASTER",
+     "HYPE",
+     "@267",
+     "FARTCOIN"
     ],
-    "unrealized_pnl": 299452.1,
-    "win_rate": 0.4588
+    "unrealized_pnl": 521973.53,
+    "win_rate": 0.1978
    },
    "resolved": true,
    "source": null
@@ -1299,15 +1304,15 @@
      "source": "curated"
     },
     {
-     "confidence": 0.6,
-     "evidence": "2000 fills across 20 markets",
-     "name": "market_maker",
+     "confidence": 0.9,
+     "evidence": "90% of gross notional is short",
+     "name": "short_bias",
      "source": "observed"
     },
     {
-     "confidence": 0.57,
-     "evidence": "57% win rate over 1206 closes, $8,128 realized",
-     "name": "smart_money",
+     "confidence": 0.6,
+     "evidence": "2000 fills across 12 markets",
+     "name": "market_maker",
      "source": "observed"
     }
    ],
@@ -1317,55 +1322,67 @@
    "observed": {
     "components": {
      "activity": 0.8474,
-     "capital_scale": 0.9912,
-     "diversification": 0.7625,
-     "realized_performance": 0.9782,
+     "capital_scale": 0.9931,
+     "diversification": 0.5886,
+     "realized_performance": 0.9341,
      "risk_control": 1.0
     },
-    "concentration": 0.475,
-    "equity": 8673055.06,
+    "concentration": 0.748,
+    "equity": 8947837.55,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 0.225,
-    "net_bias": -0.71,
-    "notional": 1950319.39,
+    "leverage": 0.688,
+    "net_bias": -0.898,
+    "notional": 6157677.49,
     "position_count": 11,
     "positions": [
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "direction": "short",
-      "entry_px": 1556.68,
+      "entry_px": 44442.1,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 15639.9385714531,
-      "notional": 926366.6988,
-      "roe": 0.1115847102,
-      "size": -598.4281,
-      "unrealized_pnl": 5197.415588
+      "liquidation_px": 126788.113870179,
+      "notional": 4608586.35897,
+      "roe": 0.2534490676,
+      "size": -105.02943,
+      "unrealized_pnl": 59151.692851
      },
      {
-      "coin": "BTC",
-      "direction": "long",
-      "entry_px": 49108.6,
+      "coin": "ETH",
+      "direction": "short",
+      "entry_px": 1374.2,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 272339.65584,
-      "roe": 0.0469954604,
-      "size": 5.53266,
-      "unrealized_pnl": 638.436195
+      "liquidation_px": 34540.0832894683,
+      "notional": 357771.31104,
+      "roe": 0.020423633,
+      "size": -260.6143,
+      "unrealized_pnl": 365.722967
+     },
+     {
+      "coin": "HYPE",
+      "direction": "short",
+      "entry_px": 59.4881,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": 1507.1400978017,
+      "notional": 342763.63356,
+      "roe": 0.019120491,
+      "size": -5798.84,
+      "unrealized_pnl": 2198.615862
      },
      {
       "coin": "ZEC",
-      "direction": "short",
-      "entry_px": 939.6224,
+      "direction": "long",
+      "entry_px": 832.5832,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 30497.2638342421,
-      "notional": 261162.765648,
-      "roe": -0.0275769471,
-      "size": -277.18,
-      "unrealized_pnl": -718.226527
+      "liquidation_px": null,
+      "notional": 284592.6582,
+      "roe": -0.055889007,
+      "size": 343.74,
+      "unrealized_pnl": -1599.499551
      },
      {
       "coin": "BNB",
@@ -1373,11 +1390,23 @@
       "entry_px": 617.162,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 20376.0868620774,
-      "notional": 192994.222674,
-      "roe": 2.1724513263,
+      "liquidation_px": 20809.4895411742,
+      "notional": 169552.64382,
+      "roe": 3.1232056905,
       "size": -399.502,
-      "unrealized_pnl": 53563.455496
+      "unrealized_pnl": 77005.03435
+     },
+     {
+      "coin": "SOL",
+      "direction": "short",
+      "entry_px": 56.5523,
+      "leverage": 20.0,
+      "leverage_type": "cross",
+      "liquidation_px": 3599.9397016214,
+      "notional": 134774.5594,
+      "roe": 0.3597975482,
+      "size": -2426.84,
+      "unrealized_pnl": 2468.994714
      },
      {
       "coin": "LIT",
@@ -1385,11 +1414,11 @@
       "entry_px": 1.702806,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 120.7386342304,
-      "notional": 149047.8,
-      "roe": -1.6311124585,
+      "liquidation_px": 123.4489780129,
+      "notional": 132409.2,
+      "roe": -0.8908638419,
       "size": -66000.0,
-      "unrealized_pnl": -36662.5849
+      "unrealized_pnl": -20023.9849
      },
      {
       "coin": "MNT",
@@ -1397,85 +1426,61 @@
       "entry_px": 0.57207,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 28.2668873543,
-      "notional": 95026.4,
-      "roe": 2.0337973092,
+      "liquidation_px": 28.8821976745,
+      "notional": 71792.0,
+      "roe": 2.7590477638,
       "size": -280000.0,
-      "unrealized_pnl": 65155.505799
+      "unrealized_pnl": 88389.905799
      },
      {
       "coin": "NEAR",
-      "direction": "short",
-      "entry_px": 3.17135,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 1024.0718961675,
-      "notional": 25391.29249,
-      "roe": 0.0222482631,
-      "size": -8024.3,
-      "unrealized_pnl": 56.617179
-     },
-     {
-      "coin": "SOL",
-      "direction": "short",
-      "entry_px": 63.6036,
-      "leverage": 20.0,
-      "leverage_type": "cross",
-      "liquidation_px": 44302.3341258305,
-      "notional": 11834.37972,
-      "roe": 0.3822496755,
-      "size": -189.69,
-      "unrealized_pnl": 230.591568
-     },
-     {
-      "coin": "UNI",
       "direction": "long",
-      "entry_px": 4.0789,
+      "entry_px": 2.80767,
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 9129.30626,
-      "roe": 0.0551380922,
-      "size": 2225.9,
-      "unrealized_pnl": 50.061225
+      "notional": 26898.40384,
+      "roe": -0.2666926982,
+      "size": 9842.8,
+      "unrealized_pnl": -737.016481
      },
      {
-      "coin": "HYPE",
+      "coin": "UNI",
       "direction": "short",
-      "entry_px": 63.183,
-      "leverage": 3.0,
+      "entry_px": 3.69305,
+      "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 93281.7947370007,
-      "notional": 5535.29756,
-      "roe": 0.0093092847,
-      "size": -87.88,
-      "unrealized_pnl": 17.23002
+      "liquidation_px": 1205.08432123,
+      "notional": 25433.6699,
+      "roe": 0.1460878972,
+      "size": -6989.0,
+      "unrealized_pnl": 377.063578
      },
      {
       "coin": "XRP",
       "direction": "long",
-      "entry_px": 0.781289,
+      "entry_px": 0.713152,
       "leverage": 20.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 1491.5661,
-      "roe": -0.0406971085,
-      "size": 1913.0,
-      "unrealized_pnl": -3.04131
+      "notional": 3103.05372,
+      "roe": 0.0422763541,
+      "size": 4342.0,
+      "unrealized_pnl": 6.545454
      }
     ],
-    "realized_pnl": 8128.12,
-    "smart_score": 92.6,
+    "realized_pnl": 6168.64,
+    "smart_score": 89.0,
     "tier": "elite",
     "top_coins": [
      "BTC",
-     "HYPE",
      "ZEC",
+     "HYPE",
      "ETH",
-     "@142"
+     "SOL"
     ],
-    "unrealized_pnl": 87525.46,
-    "win_rate": 0.5738
+    "unrealized_pnl": 207603.07,
+    "win_rate": 0.5209
    },
    "resolved": true,
    "source": null
@@ -1499,21 +1504,21 @@
      "source": "curated"
     },
     {
-     "confidence": 0.92,
-     "evidence": "92% of notional in one market (LIT)",
+     "confidence": 0.91,
+     "evidence": "91% of notional in one market (LIT)",
      "name": "concentrated",
      "source": "observed"
     },
     {
-     "confidence": 0.84,
-     "evidence": "84% of gross notional is long",
+     "confidence": 0.83,
+     "evidence": "83% of gross notional is long",
      "name": "long_bias",
      "source": "observed"
     },
     {
-     "confidence": 0.77,
-     "evidence": "77% win rate over 1335 closes, $25,949 realized",
-     "name": "smart_money",
+     "confidence": 0.7,
+     "evidence": "$-27,079 realized over 1049 closes",
+     "name": "unprofitable",
      "source": "observed"
     }
    ],
@@ -1522,19 +1527,19 @@
    "notes": "Leaderboard snapshot: account value $9,300,000; unrealized PnL $1,620,000",
    "observed": {
     "components": {
-     "activity": 0.6921,
-     "capital_scale": 0.5851,
-     "diversification": 0.2391,
-     "realized_performance": 1.0,
+     "activity": 0.8182,
+     "capital_scale": 0.5867,
+     "diversification": 0.168,
+     "realized_performance": 0.0,
      "risk_control": 1.0
     },
-    "concentration": 0.918,
-    "equity": 12474.15,
+    "concentration": 0.914,
+    "equity": 12791.67,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 4.989,
-    "net_bias": 0.836,
-    "notional": 62235.13,
+    "leverage": 4.339,
+    "net_bias": 0.827,
+    "notional": 55504.91,
     "position_count": 3,
     "positions": [
      {
@@ -1544,10 +1549,10 @@
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 57117.5523,
-      "roe": -0.2268498943,
+      "notional": 50706.7857,
+      "roe": -0.7625792812,
       "size": 25299.0,
-      "unrealized_pnl": -2714.5827
+      "unrealized_pnl": -9125.3493
      },
      {
       "coin": "HYPE",
@@ -1555,11 +1560,11 @@
       "entry_px": 62.4761,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 4244.6270409244,
-      "notional": 5117.08385,
-      "roe": -0.0415198564,
+      "liquidation_px": 3867.900722276,
+      "notional": 4797.68749,
+      "roe": 0.2731599765,
       "size": -81.23,
-      "unrealized_pnl": -42.14217
+      "unrealized_pnl": 277.25419
      },
      {
       "coin": "BTC",
@@ -1567,22 +1572,21 @@
       "entry_px": 61629.1,
       "leverage": 9.0,
       "leverage_type": "cross",
-      "liquidation_px": 35225498039.7037,
-      "notional": 0.49228,
-      "roe": 1.8109935079,
+      "liquidation_px": 32085128555.160492,
+      "notional": 0.43855,
+      "roe": 2.5956390731,
       "size": -1e-05,
-      "unrealized_pnl": 0.124011
+      "unrealized_pnl": 0.177741
      }
     ],
-    "realized_pnl": 25949.34,
-    "smart_score": 72.1,
-    "tier": "watch",
+    "realized_pnl": -27078.89,
+    "smart_score": 48.6,
+    "tier": "candidate",
     "top_coins": [
-     "xyz:ANT",
      "xyz:MU"
     ],
-    "unrealized_pnl": -2756.6,
-    "win_rate": 0.773
+    "unrealized_pnl": -8847.92,
+    "win_rate": 0.0
    },
    "resolved": true,
    "source": null
@@ -1687,18 +1691,18 @@
    "observed": {
     "components": {
      "activity": 0.331,
-     "capital_scale": 0.7334,
+     "capital_scale": 0.9256,
      "diversification": 0.5,
      "realized_performance": 0.0272,
      "risk_control": 0.5
     },
     "concentration": 1.0,
-    "equity": 136001.16,
+    "equity": 3014001.96,
     "fill_count": 2000,
     "kind": "perps",
     "leverage": 0.0,
     "net_bias": -1.0,
-    "notional": 6.21,
+    "notional": 5.4,
     "position_count": 1,
     "positions": [
      {
@@ -1707,16 +1711,16 @@
       "entry_px": 0.44759,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 5181.2330638095,
-      "notional": 6.2085,
-      "roe": 4.4516186689,
+      "liquidation_px": 114819.3282852571,
+      "notional": 5.40375,
+      "roe": 5.1708036373,
       "size": -25.0,
-      "unrealized_pnl": 4.98125
+      "unrealized_pnl": 5.786
      }
     ],
     "realized_pnl": -27734.17,
-    "smart_score": 40.6,
-    "tier": "archive",
+    "smart_score": 45.4,
+    "tier": "candidate",
     "top_coins": [
      "xyz:XYZ100",
      "xyz:BRENTOIL",
@@ -1724,7 +1728,7 @@
      "xyz:SP500",
      "@210"
     ],
-    "unrealized_pnl": 4.98,
+    "unrealized_pnl": 5.79,
     "win_rate": 0.0326
    },
    "resolved": true,
@@ -1749,9 +1753,27 @@
      "source": "curated"
     },
     {
-     "confidence": 0.65,
-     "evidence": "65% win rate over 870 closes, $169,350 realized",
+     "confidence": 1.0,
+     "evidence": "100% of gross notional is long",
+     "name": "long_bias",
+     "source": "observed"
+    },
+    {
+     "confidence": 1.0,
+     "evidence": "100% win rate over 663 closes, $261,472 realized",
      "name": "smart_money",
+     "source": "observed"
+    },
+    {
+     "confidence": 0.9,
+     "evidence": "32.8x account leverage - liquidation risk",
+     "name": "high_leverage",
+     "source": "observed"
+    },
+    {
+     "confidence": 0.88,
+     "evidence": "88% of notional in one market (BTC)",
+     "name": "concentrated",
      "source": "observed"
     }
    ],
@@ -1760,29 +1782,55 @@
    "notes": "Leaderboard snapshot: account value $1,020,000; unrealized PnL $-992,500",
    "observed": {
     "components": {
-     "activity": 0.5737,
-     "capital_scale": 0.0,
-     "diversification": 0.625,
+     "activity": 0.6213,
+     "capital_scale": 0.7835,
+     "diversification": 0.2596,
      "realized_performance": 1.0,
-     "risk_control": 0.5
+     "risk_control": 0.0
     },
-    "concentration": 0.0,
-    "equity": 0.0,
+    "concentration": 0.877,
+    "equity": 305092.16,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 0.0,
-    "net_bias": 0.0,
-    "notional": 0.0,
-    "position_count": 0,
-    "positions": [],
-    "realized_pnl": 169350.47,
-    "smart_score": 53.3,
+    "leverage": 32.783,
+    "net_bias": 1.0,
+    "notional": 10001950.0,
+    "position_count": 2,
+    "positions": [
+     {
+      "coin": "BTC",
+      "direction": "long",
+      "entry_px": 45173.5,
+      "leverage": 40.0,
+      "leverage_type": "cross",
+      "liquidation_px": 42973.1384355949,
+      "notional": 8767600.0,
+      "roe": -1.1825567868,
+      "size": 200.0,
+      "unrealized_pnl": -267101.17992
+     },
+     {
+      "coin": "ETH",
+      "direction": "long",
+      "entry_px": 1355.0,
+      "leverage": 25.0,
+      "leverage_type": "cross",
+      "liquidation_px": 1177.8376882426,
+      "notional": 1234350.0,
+      "roe": 0.3044280443,
+      "size": 900.0,
+      "unrealized_pnl": 14850.0
+     }
+    ],
+    "realized_pnl": 261472.04,
+    "smart_score": 60.9,
     "tier": "candidate",
     "top_coins": [
-     "BTC"
+     "BTC",
+     "ETH"
     ],
-    "unrealized_pnl": 0,
-    "win_rate": 0.6517
+    "unrealized_pnl": -252251.18,
+    "win_rate": 1.0
    },
    "resolved": true,
    "source": null
@@ -1818,18 +1866,18 @@
    "observed": {
     "components": {
      "activity": 0.3085,
-     "capital_scale": 0.6345,
+     "capital_scale": 0.6429,
      "diversification": 0.2902,
      "realized_performance": 0.8788,
      "risk_control": 1.0
     },
     "concentration": 1.0,
-    "equity": 27640.94,
+    "equity": 31629.81,
     "fill_count": 51,
     "kind": "perps",
-    "leverage": 2.279,
+    "leverage": 1.865,
     "net_bias": -1.0,
-    "notional": 62981.0,
+    "notional": 59000.0,
     "position_count": 1,
     "positions": [
      {
@@ -1838,15 +1886,15 @@
       "entry_px": 38.974,
       "leverage": 4.0,
       "leverage_type": "cross",
-      "liquidation_px": 86.3066129914,
-      "notional": 62981.0,
-      "roe": -2.4638990096,
+      "liquidation_px": 86.31410402,
+      "notional": 59000.0,
+      "roe": -2.0553189306,
       "size": -1000.0,
-      "unrealized_pnl": -24007.0
+      "unrealized_pnl": -20026.0
      }
     ],
     "realized_pnl": 34.04,
-    "smart_score": 63.4,
+    "smart_score": 63.6,
     "tier": "candidate",
     "top_coins": [
      "BTC",
@@ -1854,7 +1902,7 @@
      "xyz:XYZ100",
      "HYPE"
     ],
-    "unrealized_pnl": -24007.0,
+    "unrealized_pnl": -20026.0,
     "win_rate": 0.4545
    },
    "resolved": true,
@@ -1937,19 +1985,13 @@
     },
     {
      "confidence": 0.7,
-     "evidence": "long/short balanced (net bias -0.06)",
+     "evidence": "long/short balanced (net bias +0.05)",
      "name": "market_neutral",
      "source": "observed"
     },
     {
-     "confidence": 0.7,
-     "evidence": "$-2,413 realized over 941 closes",
-     "name": "unprofitable",
-     "source": "observed"
-    },
-    {
      "confidence": 0.6,
-     "evidence": "2000 fills across 178 markets",
+     "evidence": "2000 fills across 155 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -1960,177 +2002,177 @@
    "observed": {
     "components": {
      "activity": 0.8474,
-     "capital_scale": 0.9438,
-     "diversification": 0.965,
-     "realized_performance": 0.2356,
+     "capital_scale": 0.949,
+     "diversification": 0.974,
+     "realized_performance": 0.9574,
      "risk_control": 1.0
     },
-    "concentration": 0.07,
-    "equity": 4041403.97,
+    "concentration": 0.052,
+    "equity": 4395848.73,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 2.412,
-    "net_bias": -0.055,
-    "notional": 9749055.59,
+    "leverage": 2.111,
+    "net_bias": 0.048,
+    "notional": 9278198.62,
     "position_count": 174,
     "positions": [
      {
-      "coin": "HYPE",
-      "direction": "long",
-      "entry_px": 62.7505,
-      "leverage": 10.0,
+      "coin": "SKY",
+      "direction": "short",
+      "entry_px": 0.044688,
+      "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 678690.66424,
-      "roe": 0.0298777534,
-      "size": 10783.48,
-      "unrealized_pnl": 2021.734744
+      "liquidation_px": 0.2782934882,
+      "notional": 486160.946327,
+      "roe": 0.2916938321,
+      "size": -12050689.0,
+      "unrealized_pnl": 52361.195761
+     },
+     {
+      "coin": "ETHFI",
+      "direction": "short",
+      "entry_px": 0.36519,
+      "leverage": 5.0,
+      "leverage_type": "cross",
+      "liquidation_px": 3.0285808971,
+      "notional": 405663.426399,
+      "roe": 0.1199895423,
+      "size": -1138129.3,
+      "unrealized_pnl": 9974.439461
      },
      {
       "coin": "RUNE",
       "direction": "short",
-      "entry_px": 0.54993,
+      "entry_px": 0.54928,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 3.4188446829,
-      "notional": 423198.520128,
-      "roe": 0.758058291,
-      "size": -907061.3,
-      "unrealized_pnl": 75627.900833
+      "liquidation_px": 3.8134503813,
+      "notional": 357210.997989,
+      "roe": 1.3513419378,
+      "size": -891178.3,
+      "unrealized_pnl": 132299.106689
      },
      {
-      "coin": "XPL",
-      "direction": "short",
-      "entry_px": 0.046496,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 0.365898152,
-      "notional": 399124.351395,
-      "roe": 0.1702024705,
-      "size": -8732619.0,
-      "unrealized_pnl": 6910.81891
-     },
-     {
-      "coin": "SKY",
-      "direction": "short",
-      "entry_px": 0.046183,
-      "leverage": 3.0,
-      "leverage_type": "cross",
-      "liquidation_px": 0.3178986885,
-      "notional": 398603.300256,
-      "roe": 0.1844735865,
-      "size": -9196274.0,
-      "unrealized_pnl": 26116.530121
-     },
-     {
-      "coin": "ZEC",
-      "direction": "short",
-      "entry_px": 939.9844,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 7915.7786254127,
-      "notional": 378857.886,
-      "roe": -0.0193151829,
-      "size": -402.27,
-      "unrealized_pnl": -730.360232
-     },
-     {
-      "coin": "XMR",
+      "coin": "HYPE",
       "direction": "long",
-      "entry_px": 320.652,
-      "leverage": 5.0,
+      "entry_px": 59.4548,
+      "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 319109.73055,
-      "roe": -0.05055748,
-      "size": 1005.355,
-      "unrealized_pnl": -3259.636569
+      "notional": 313780.0758,
+      "roe": -0.080042523,
+      "size": 5320.2,
+      "unrealized_pnl": -2531.840383
      },
      {
       "coin": "SYRUP",
       "direction": "short",
-      "entry_px": 0.071616,
+      "entry_px": 0.069098,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 0.631210855,
-      "notional": 287854.760212,
-      "roe": 0.2939935528,
-      "size": -4456094.0,
-      "unrealized_pnl": 31273.925353
+      "liquidation_px": 0.603080472,
+      "notional": 298448.8379,
+      "roe": 0.5316850671,
+      "size": -5249575.0,
+      "unrealized_pnl": 64287.092498
      },
      {
-      "coin": "ZRO",
+      "coin": "ALGO",
       "direction": "short",
-      "entry_px": 1.02672,
+      "entry_px": 0.095243,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 10.3888374391,
-      "notional": 232027.845229,
-      "roe": 0.965944249,
-      "size": -280101.7,
-      "unrealized_pnl": 55558.46933
+      "liquidation_px": 1.1039253549,
+      "notional": 291625.471788,
+      "roe": -0.0708588571,
+      "size": -3019116.0,
+      "unrealized_pnl": -4075.098165
      },
      {
-      "coin": "STABLE",
+      "coin": "BTC",
+      "direction": "short",
+      "entry_px": 44398.0,
+      "leverage": 20.0,
+      "leverage_type": "cross",
+      "liquidation_px": 553211.3358611818,
+      "notional": 284089.866,
+      "roe": 0.269411336,
+      "size": -6.48607,
+      "unrealized_pnl": 3879.105264
+     },
+     {
+      "coin": "ZEC",
       "direction": "long",
-      "entry_px": 0.02605,
+      "entry_px": 828.5116,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 260318.5729,
+      "roe": -0.0314010589,
+      "size": 315.19,
+      "unrealized_pnl": -820.00278
+     },
+     {
+      "coin": "XMR",
+      "direction": "long",
+      "entry_px": 309.821,
+      "leverage": 5.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 254872.6272,
+      "roe": -0.5587377467,
+      "size": 926.136,
+      "unrealized_pnl": -32064.523395
+     },
+     {
+      "coin": "XPL",
+      "direction": "short",
+      "entry_px": 0.041657,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": 0.3644496624,
+      "notional": 245850.030396,
+      "roe": 3.6966740186,
+      "size": -9362862.0,
+      "unrealized_pnl": 144182.201988
+     },
+     {
+      "coin": "USUAL",
+      "direction": "short",
+      "entry_px": 0.00964,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 225727.891623,
-      "roe": -0.439668056,
-      "size": 10152831.0,
-      "unrealized_pnl": -38762.686032
-     },
-     {
-      "coin": "ETC",
-      "direction": "long",
-      "entry_px": 5.3671,
-      "leverage": 5.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 220916.335564,
-      "roe": -0.3501505612,
-      "size": 44260.28,
-      "unrealized_pnl": -16635.80292
-     },
-     {
-      "coin": "FET",
-      "direction": "short",
-      "entry_px": 0.118663,
-      "leverage": 5.0,
-      "leverage_type": "cross",
-      "liquidation_px": 1.4876191287,
-      "notional": 216661.4895,
-      "roe": 0.3081468223,
-      "size": -1945770.0,
-      "unrealized_pnl": 14229.675777
+      "liquidation_px": 0.1256066051,
+      "notional": 209707.238752,
+      "roe": 0.3363839371,
+      "size": -24498509.2,
+      "unrealized_pnl": 26483.601594
      },
      {
       "coin": "ATOM",
       "direction": "long",
-      "entry_px": 1.1264,
+      "entry_px": 1.0749,
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 182275.19505,
-      "roe": -0.3260720943,
-      "size": 173100.85,
-      "unrealized_pnl": -12716.254035
+      "notional": 200712.520788,
+      "roe": -0.7190576849,
+      "size": 218070.97,
+      "unrealized_pnl": -33713.110318
      }
     ],
-    "realized_pnl": -2413.01,
-    "smart_score": 75.9,
-    "tier": "watch",
+    "realized_pnl": 22371.04,
+    "smart_score": 94.2,
+    "tier": "elite",
     "top_coins": [
-     "xyz:SKHX",
-     "SKY",
-     "XMR",
+     "COMP",
      "ZEC",
-     "BTC"
+     "XPL",
+     "GRASS",
+     "CRV"
     ],
-    "unrealized_pnl": 136735.65,
-    "win_rate": 0.2827
+    "unrealized_pnl": 109144.16,
+    "win_rate": 0.5489
    },
    "resolved": true,
    "source": null
@@ -2154,14 +2196,20 @@
      "source": "curated"
     },
     {
-     "confidence": 0.7,
-     "evidence": "$-140 realized over 1204 closes",
-     "name": "unprofitable",
+     "confidence": 0.98,
+     "evidence": "98% of gross notional is short",
+     "name": "short_bias",
+     "source": "observed"
+    },
+    {
+     "confidence": 0.65,
+     "evidence": "65% win rate over 1259 closes, $4,401 realized",
+     "name": "smart_money",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 12 markets",
+     "evidence": "2000 fills across 14 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -2172,93 +2220,93 @@
    "observed": {
     "components": {
      "activity": 0.8474,
-     "capital_scale": 0.9249,
-     "diversification": 0.6716,
-     "realized_performance": 0.4284,
+     "capital_scale": 0.9276,
+     "diversification": 0.6104,
+     "realized_performance": 1.0,
      "risk_control": 1.0
     },
-    "concentration": 0.582,
-    "equity": 2982821.9,
+    "concentration": 0.756,
+    "equity": 3111241.54,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 0.068,
-    "net_bias": -0.751,
-    "notional": 201640.17,
+    "leverage": 0.073,
+    "net_bias": -0.978,
+    "notional": 227946.96,
     "position_count": 5,
     "positions": [
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "direction": "short",
-      "entry_px": 1544.7,
+      "entry_px": 43776.2,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 40035.0329115875,
-      "notional": 117383.60075,
-      "roe": -0.0362204744,
-      "size": -75.8537,
-      "unrealized_pnl": -212.200186
+      "liquidation_px": 824137.1945322894,
+      "notional": 172280.73,
+      "roe": -0.0108590447,
+      "size": -3.93335,
+      "unrealized_pnl": -93.489447
+     },
+     {
+      "coin": "ETH",
+      "direction": "short",
+      "entry_px": 1371.29,
+      "leverage": 20.0,
+      "leverage_type": "cross",
+      "liquidation_px": 129608.4036319162,
+      "notional": 32556.54661,
+      "roe": 0.0144413225,
+      "size": -23.7587,
+      "unrealized_pnl": 23.524966
+     },
+     {
+      "coin": "SOL",
+      "direction": "short",
+      "entry_px": 55.5208,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": 11662.1895931025,
+      "notional": 14488.82852,
+      "roe": 0.0098707878,
+      "size": -261.22,
+      "unrealized_pnl": 14.315746
      },
      {
       "coin": "HYPE",
       "direction": "short",
-      "entry_px": 63.2028,
+      "entry_px": 59.1134,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 5544.8449171053,
-      "notional": 32560.34492,
-      "roe": 0.0125703385,
-      "size": -517.34,
-      "unrealized_pnl": 137.005588
-     },
-     {
-      "coin": "SOL",
-      "direction": "long",
-      "entry_px": 62.3639,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 25110.01995,
-      "roe": 0.0001619173,
-      "size": 402.63,
-      "unrealized_pnl": 0.406568
-     },
-     {
-      "coin": "BTC",
-      "direction": "short",
-      "entry_px": 49250.4,
-      "leverage": 20.0,
-      "leverage_type": "cross",
-      "liquidation_px": 7100869.05900333,
-      "notional": 20512.33674,
-      "roe": 0.0277821346,
-      "size": -0.41707,
-      "unrealized_pnl": 28.533461
+      "liquidation_px": 28561.6758726154,
+      "notional": 6124.37936,
+      "roe": 0.0068215726,
+      "size": -103.84,
+      "unrealized_pnl": 13.957704
      },
      {
       "coin": "XRP",
-      "direction": "short",
-      "entry_px": 0.780749,
+      "direction": "long",
+      "entry_px": 0.711908,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 373.5730216329,
-      "notional": 6073.8642,
-      "roe": 0.0172905183,
-      "size": -7793.0,
-      "unrealized_pnl": 10.520216
+      "liquidation_px": null,
+      "notional": 2496.47333,
+      "roe": 0.0278286122,
+      "size": 3497.0,
+      "unrealized_pnl": 6.928059
      }
     ],
-    "realized_pnl": -140.47,
-    "smart_score": 75.9,
-    "tier": "watch",
+    "realized_pnl": 4400.98,
+    "smart_score": 89.3,
+    "tier": "elite",
     "top_coins": [
      "BTC",
      "HYPE",
-     "SOL",
      "ETH",
-     "@142"
+     "SOL",
+     "XRP"
     ],
-    "unrealized_pnl": -35.73,
-    "win_rate": 0.5141
+    "unrealized_pnl": -34.76,
+    "win_rate": 0.6497
    },
    "resolved": true,
    "source": null
@@ -2288,14 +2336,14 @@
      "source": "observed"
     },
     {
-     "confidence": 0.66,
-     "evidence": "66% win rate over 1362 closes, $61,346 realized",
+     "confidence": 0.71,
+     "evidence": "71% win rate over 1542 closes, $462,263 realized",
      "name": "smart_money",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 16 markets",
+     "evidence": "2000 fills across 14 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -2305,68 +2353,68 @@
    "notes": "Leaderboard snapshot: account value $42,980,000; unrealized PnL $-13,170,000",
    "observed": {
     "components": {
-     "activity": 0.8263,
+     "activity": 0.7884,
      "capital_scale": 1.0,
-     "diversification": 0.769,
+     "diversification": 0.7574,
      "realized_performance": 1.0,
      "risk_control": 1.0
     },
     "concentration": 0.462,
-    "equity": 30394771.02,
+    "equity": 38185697.49,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 4.978,
+    "leverage": 3.433,
     "net_bias": -0.989,
-    "notional": 151306115.02,
+    "notional": 131084996.16,
     "position_count": 35,
     "positions": [
      {
       "coin": "BTC",
       "direction": "short",
-      "entry_px": 53322.2,
+      "entry_px": 53136.8,
       "leverage": 30.0,
       "leverage_type": "cross",
-      "liquidation_px": 67891.3328206481,
-      "notional": 69834071.327832,
-      "roe": 2.3317474616,
-      "size": -1420.03244,
-      "unrealized_pnl": 5885280.189761
+      "liquidation_px": 68932.0900578568,
+      "notional": 60603738.97116,
+      "roe": 5.2612415395,
+      "size": -1383.07862,
+      "unrealized_pnl": 12888719.109829
      },
      {
       "coin": "ETH",
       "direction": "short",
-      "entry_px": 1611.7,
+      "entry_px": 1611.49,
       "leverage": 25.0,
       "leverage_type": "cross",
-      "liquidation_px": 2469.2690151959,
-      "notional": 44263624.339194,
-      "roe": 1.0002890632,
-      "size": -28608.4877,
-      "unrealized_pnl": 1844873.025298
+      "liquidation_px": 2591.740976001,
+      "notional": 38699388.11662,
+      "roe": 3.7371700922,
+      "size": -28235.3627,
+      "unrealized_pnl": 6801831.951954
      },
      {
       "coin": "ZEC",
       "direction": "short",
-      "entry_px": 770.7895,
+      "entry_px": 771.4414,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 2087.4478747505,
-      "notional": 20084053.41,
-      "roe": -1.1053630141,
-      "size": -21339.0,
-      "unrealized_pnl": -3636175.238301
+      "liquidation_px": 2355.1230565959,
+      "notional": 17341567.7708,
+      "roe": -0.3547807785,
+      "size": -20990.06,
+      "unrealized_pnl": -1148964.853668
      },
      {
       "coin": "SOL",
       "direction": "short",
-      "entry_px": 68.491,
+      "entry_px": 68.3025,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 255.9067151972,
-      "notional": 8456671.77345,
-      "roe": 1.7917905778,
-      "size": -135621.39,
-      "unrealized_pnl": 832184.233608
+      "liquidation_px": 324.3132903662,
+      "notional": 7078905.43191,
+      "roe": 3.7584339393,
+      "size": -127623.73,
+      "unrealized_pnl": 1638117.797806
      },
      {
       "coin": "HYPE",
@@ -2374,35 +2422,23 @@
       "entry_px": 64.2249,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 606.6364960475,
-      "notional": 2920710.91926,
-      "roe": 0.1011219328,
+      "liquidation_px": 764.7100958891,
+      "notional": 2737603.70481,
+      "roe": 0.4082457604,
       "size": -46415.01,
-      "unrealized_pnl": 60288.892509
+      "unrealized_pnl": 243396.106959
      },
      {
       "coin": "DOGE",
       "direction": "short",
-      "entry_px": 0.057861,
+      "entry_px": 0.057656,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 1.1743030556,
-      "notional": 1222582.641651,
-      "roe": 0.6495931644,
-      "size": -22597317.0,
-      "unrealized_pnl": 84935.483653
-     },
-     {
-      "coin": "XRP",
-      "direction": "short",
-      "entry_px": 0.823933,
-      "leverage": 20.0,
-      "leverage_type": "cross",
-      "liquidation_px": 29.5733974954,
-      "notional": 710391.57375,
-      "roe": 1.0846318515,
-      "size": -911635.0,
-      "unrealized_pnl": 40734.778296
+      "liquidation_px": 1.6642935516,
+      "notional": 908710.485416,
+      "roe": 2.227556979,
+      "size": -20277832.0,
+      "unrealized_pnl": 260433.479955
      },
      {
       "coin": "LIT",
@@ -2411,10 +2447,10 @@
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 663169.7529,
-      "roe": -0.5366376734,
+      "notional": 588813.28785,
+      "roe": -1.037082459,
       "size": 293841.0,
-      "unrealized_pnl": -79734.031703
+      "unrealized_pnl": -154090.496753
      },
      {
       "coin": "WLD",
@@ -2422,11 +2458,11 @@
       "entry_px": 0.38125,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 8.8781613388,
-      "notional": 633385.92665,
-      "roe": 4.321451721,
+      "liquidation_px": 11.4125221212,
+      "notional": 531429.808665,
+      "roe": 5.2355275063,
       "size": -2925570.1,
-      "unrealized_pnl": 482015.220843
+      "unrealized_pnl": 583971.338828
      },
      {
       "coin": "NEAR",
@@ -2434,11 +2470,23 @@
       "entry_px": 3.13211,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 149.0699649391,
-      "notional": 548928.945324,
-      "roe": -0.089844798,
+      "liquidation_px": 191.9036646756,
+      "notional": 473846.5072,
+      "roe": 1.2902430152,
       "size": -173697.4,
-      "unrealized_pnl": -4887.925551
+      "unrealized_pnl": 70194.512573
+     },
+     {
+      "coin": "XRP",
+      "direction": "short",
+      "entry_px": 0.810984,
+      "leverage": 20.0,
+      "leverage_type": "cross",
+      "liquidation_px": 52.9196332505,
+      "notional": 469362.94695,
+      "roe": 2.388064543,
+      "size": -657233.0,
+      "unrealized_pnl": 63642.580007
      },
      {
       "coin": "ASTER",
@@ -2446,11 +2494,11 @@
       "entry_px": 0.77843,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 29.8577071919,
-      "notional": 331514.36172,
-      "roe": 2.4354797919,
+      "liquidation_px": 38.8511150248,
+      "notional": 287166.8637,
+      "roe": 2.7785420178,
       "size": -830322.0,
-      "unrealized_pnl": 314833.365762
+      "unrealized_pnl": 359180.863782
      },
      {
       "coin": "VVV",
@@ -2458,25 +2506,25 @@
       "entry_px": 23.8125,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 2062.1298111382,
-      "notional": 250569.11772,
-      "roe": 0.2076935139,
+      "liquidation_px": 2687.1912240918,
+      "notional": 234504.38589,
+      "roe": 0.3867165926,
       "size": -11305.23,
-      "unrealized_pnl": 18637.48868
+      "unrealized_pnl": 34702.22051
      }
     ],
-    "realized_pnl": 61345.75,
-    "smart_score": 93.1,
+    "realized_pnl": 462263.01,
+    "smart_score": 92.1,
     "tier": "elite",
     "top_coins": [
+     "DOGE",
+     "BTC",
      "ZEC",
-     "xyz:TSLA",
-     "xyz:ANT",
-     "HYPE",
-     "BTC"
+     "xyz:SPCX",
+     "xyz:ANT"
     ],
-    "unrealized_pnl": 6868659.84,
-    "win_rate": 0.663
+    "unrealized_pnl": 22883321.04,
+    "win_rate": 0.7114
    },
    "resolved": true,
    "source": null
@@ -2577,18 +2625,18 @@
    "observed": {
     "components": {
      "activity": 0.4996,
-     "capital_scale": 0.8183,
-     "diversification": 0.3691,
+     "capital_scale": 0.7809,
+     "diversification": 0.3686,
      "realized_performance": 0.5,
-     "risk_control": 0.9386
+     "risk_control": 0.6917
     },
-    "concentration": 0.908,
-    "equity": 534433.11,
+    "concentration": 0.909,
+    "equity": 292766.37,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 5.921,
+    "leverage": 9.625,
     "net_bias": 1.0,
-    "notional": 3164485.87,
+    "notional": 2818012.53,
     "position_count": 3,
     "positions": [
      {
@@ -2597,11 +2645,11 @@
       "entry_px": 69240.0,
       "leverage": 40.0,
       "leverage_type": "isolated",
-      "liquidation_px": 42388.1375525656,
-      "notional": 2873450.001996,
-      "roe": -11.5899743748,
+      "liquidation_px": 40571.9211551719,
+      "notional": 2560277.85276,
+      "roe": -14.6863319863,
       "size": 58.42982,
-      "unrealized_pnl": -1172234.489675
+      "unrealized_pnl": -1485406.638911
      },
      {
       "coin": "ONDO",
@@ -2609,11 +2657,11 @@
       "entry_px": 0.357155,
       "leverage": 10.0,
       "leverage_type": "isolated",
-      "liquidation_px": 0.1767509999,
-      "notional": 193485.66948,
-      "roe": -3.054290217,
+      "liquidation_px": 0.1767325492,
+      "notional": 168378.62832,
+      "roe": -3.9555777484,
       "size": 779964.0,
-      "unrealized_pnl": -85082.936934
+      "unrealized_pnl": -110189.978094
      },
      {
       "coin": "HBAR",
@@ -2621,15 +2669,15 @@
       "entry_px": 0.126224,
       "leverage": 5.0,
       "leverage_type": "isolated",
-      "liquidation_px": 0.0283461328,
-      "notional": 97550.194311,
-      "roe": -3.150951623,
+      "liquidation_px": 0.028347068,
+      "notional": 89356.053222,
+      "roe": -3.3062702606,
       "size": 2089809.0,
-      "unrealized_pnl": -166234.668009
+      "unrealized_pnl": -174428.809098
      }
     ],
     "realized_pnl": -253801.73,
-    "smart_score": 62.6,
+    "smart_score": 57.9,
     "tier": "candidate",
     "top_coins": [
      "BTC",
@@ -2638,7 +2686,7 @@
      "xyz:SPCX",
      "xyz:ANT"
     ],
-    "unrealized_pnl": -1423552.09,
+    "unrealized_pnl": -1770025.43,
     "win_rate": 0.7795
    },
    "resolved": true,
@@ -2730,20 +2778,14 @@
      "source": "curated"
     },
     {
-     "confidence": 0.7,
-     "evidence": "long/short balanced (net bias -0.18)",
-     "name": "market_neutral",
-     "source": "observed"
-    },
-    {
-     "confidence": 0.63,
-     "evidence": "63% win rate over 1024 closes, $3,949 realized",
+     "confidence": 0.74,
+     "evidence": "74% win rate over 1034 closes, $28,635 realized",
      "name": "smart_money",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 31 markets",
+     "evidence": "2000 fills across 32 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -2754,31 +2796,43 @@
    "observed": {
     "components": {
      "activity": 0.8474,
-     "capital_scale": 0.8262,
-     "diversification": 0.86,
+     "capital_scale": 0.8371,
+     "diversification": 0.8275,
      "realized_performance": 1.0,
      "risk_control": 1.0
     },
-    "concentration": 0.28,
-    "equity": 607051.3,
+    "concentration": 0.345,
+    "equity": 723451.53,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 3.161,
-    "net_bias": -0.18,
-    "notional": 1919149.75,
+    "leverage": 4.165,
+    "net_bias": -0.222,
+    "notional": 3012957.93,
     "position_count": 48,
     "positions": [
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "direction": "short",
-      "entry_px": 1557.39,
-      "leverage": 25.0,
+      "entry_px": 44004.1,
+      "leverage": 40.0,
       "leverage_type": "cross",
-      "liquidation_px": 2999.1296872864,
-      "notional": 537675.60299,
-      "roe": 0.1524227772,
-      "size": -347.3581,
-      "unrealized_pnl": 3298.269602
+      "liquidation_px": 68226.4228663784,
+      "notional": 1039546.25156,
+      "roe": 0.1601110909,
+      "size": -23.71877,
+      "unrealized_pnl": 4177.794891
+     },
+     {
+      "coin": "HYPE",
+      "direction": "short",
+      "entry_px": 61.9021,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": 121.9753943568,
+      "notional": 522737.59776,
+      "roe": 0.4694686711,
+      "size": -8860.56,
+      "unrealized_pnl": 25749.763251
      },
      {
       "coin": "PAXG",
@@ -2787,144 +2841,132 @@
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 310675.0464,
-      "roe": 0.3133029315,
-      "size": 82.944,
-      "unrealized_pnl": 9437.849681
+      "notional": 312036.4272,
+      "roe": 0.3725019952,
+      "size": 82.832,
+      "unrealized_pnl": 11205.993672
      },
      {
-      "coin": "HYPE",
-      "direction": "short",
-      "entry_px": 62.3616,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 264.6175677639,
-      "notional": 152853.39129,
-      "roe": -0.0941891318,
-      "size": -2428.21,
-      "unrealized_pnl": -1426.278826
-     },
-     {
-      "coin": "NEAR",
-      "direction": "short",
-      "entry_px": 3.38209,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 18.3774100435,
-      "notional": 101746.5545,
-      "roe": 0.652247441,
-      "size": -32183.0,
-      "unrealized_pnl": 7099.452985
-     },
-     {
-      "coin": "ZEC",
-      "direction": "short",
-      "entry_px": 940.6725,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 5920.3651253607,
-      "notional": 92633.4808,
-      "roe": -0.0117731421,
-      "size": -98.36,
-      "unrealized_pnl": -108.930468
-     },
-     {
-      "coin": "ZRO",
+      "coin": "LIT",
       "direction": "long",
-      "entry_px": 1.0396,
+      "entry_px": 1.956539,
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 75915.186039,
-      "roe": -1.01768111,
-      "size": 91683.9,
-      "unrealized_pnl": -19400.116597
-     },
-     {
-      "coin": "XLM",
-      "direction": "long",
-      "entry_px": 0.113888,
-      "leverage": 5.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 74836.75696,
-      "roe": -0.1540492759,
-      "size": 677992.0,
-      "unrealized_pnl": -2379.00649
-     },
-     {
-      "coin": "ENA",
-      "direction": "long",
-      "entry_px": 0.101791,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 56938.420925,
-      "roe": -0.6598071916,
-      "size": 598879.0,
-      "unrealized_pnl": -4022.227418
-     },
-     {
-      "coin": "BTC",
-      "direction": "long",
-      "entry_px": 49180.4,
-      "leverage": 40.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 52891.98176,
-      "roe": 0.0028595838,
-      "size": 1.07539,
-      "unrealized_pnl": 3.780956
+      "notional": 267515.12,
+      "roe": 0.1238428553,
+      "size": 133424.0,
+      "unrealized_pnl": 6465.818183
      },
      {
       "coin": "SUI",
       "direction": "long",
-      "entry_px": 0.65148,
+      "entry_px": 0.58452,
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 47578.215054,
-      "roe": -0.6562355332,
-      "size": 78159.8,
-      "unrealized_pnl": -3341.534928
+      "notional": 97483.126621,
+      "roe": -0.7793196708,
+      "size": 180869.3,
+      "unrealized_pnl": -8239.144557
      },
      {
-      "coin": "SOL",
+      "coin": "XRP",
       "direction": "long",
-      "entry_px": 62.7984,
+      "entry_px": 0.719091,
       "leverage": 20.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 45844.19847,
-      "roe": -0.1335879865,
-      "size": 734.93,
-      "unrealized_pnl": -308.270772
+      "notional": 78997.87601,
+      "roe": -0.1196460211,
+      "size": 110519.0,
+      "unrealized_pnl": -475.433262
      },
      {
-      "coin": "FARTCOIN",
-      "direction": "short",
-      "entry_px": 0.08214,
+      "coin": "ENA",
+      "direction": "long",
+      "entry_px": 0.093704,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 0.9375396452,
-      "notional": 40245.40128,
-      "roe": 1.3322136931,
-      "size": -565244.4,
-      "unrealized_pnl": 6185.60181
+      "liquidation_px": null,
+      "notional": 74997.457298,
+      "roe": -1.1997662578,
+      "size": 909479.0,
+      "unrealized_pnl": -10224.662358
+     },
+     {
+      "coin": "ZEC",
+      "direction": "long",
+      "entry_px": 827.5483,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 70606.4636,
+      "roe": -0.0117011046,
+      "size": 85.42,
+      "unrealized_pnl": -82.714146
+     },
+     {
+      "coin": "PUMP",
+      "direction": "short",
+      "entry_px": 0.002186,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": 0.020829287,
+      "notional": 64130.061258,
+      "roe": 0.1827972432,
+      "size": -29869614.0,
+      "unrealized_pnl": 1194.107802
+     },
+     {
+      "coin": "DOGE",
+      "direction": "long",
+      "entry_px": 0.048533,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 51933.942324,
+      "roe": -0.7618507728,
+      "size": 1158309.0,
+      "unrealized_pnl": -4282.883197
+     },
+     {
+      "coin": "ONDO",
+      "direction": "short",
+      "entry_px": 0.262188,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": 3.7010647051,
+      "notional": 34552.1696,
+      "roe": 1.7692920413,
+      "size": -160112.0,
+      "unrealized_pnl": 7427.414384
+     },
+     {
+      "coin": "TAO",
+      "direction": "long",
+      "entry_px": 148.427,
+      "leverage": 5.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 32413.365285,
+      "roe": -0.311024411,
+      "size": 232.863,
+      "unrealized_pnl": -2150.010734
      }
     ],
-    "realized_pnl": 3949.21,
-    "smart_score": 90.5,
+    "realized_pnl": 28635.48,
+    "smart_score": 90.3,
     "tier": "elite",
     "top_coins": [
      "ZEC",
      "BTC",
      "ETH",
-     "HYPE",
-     "SOL"
+     "XRP",
+     "PUMP"
     ],
-    "unrealized_pnl": 959.56,
-    "win_rate": 0.6338
+    "unrealized_pnl": 39416.28,
+    "win_rate": 0.7379
    },
    "resolved": true,
    "source": null
@@ -2966,18 +3008,18 @@
    "observed": {
     "components": {
      "activity": 0.7833,
-     "capital_scale": 0.8469,
+     "capital_scale": 0.8524,
      "diversification": 0.1981,
      "realized_performance": 0.0,
      "risk_control": 1.0
     },
     "concentration": 1.0,
-    "equity": 847521.0,
+    "equity": 926854.36,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 1.486,
+    "leverage": 1.273,
     "net_bias": -1.0,
-    "notional": 1259096.63,
+    "notional": 1179920.59,
     "position_count": 1,
     "positions": [
      {
@@ -2986,21 +3028,21 @@
       "entry_px": 25.9443,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 126.983452556,
-      "notional": 1259096.629548,
-      "roe": -14.2653031264,
+      "liquidation_px": 126.9909435865,
+      "notional": 1179920.58996,
+      "roe": -12.7394229391,
       "size": -20000.01,
-      "unrealized_pnl": -740208.972144
+      "unrealized_pnl": -661032.932556
      }
     ],
     "realized_pnl": -208684.19,
-    "smart_score": 54.8,
+    "smart_score": 54.9,
     "tier": "candidate",
     "top_coins": [
      "HYPE",
      "@107"
     ],
-    "unrealized_pnl": -740208.97,
+    "unrealized_pnl": -661032.93,
     "win_rate": 0.0
    },
    "resolved": true,
@@ -3025,14 +3067,14 @@
      "source": "curated"
     },
     {
-     "confidence": 0.71,
-     "evidence": "71% win rate over 1216 closes, $114,683 realized",
-     "name": "smart_money",
+     "confidence": 0.7,
+     "evidence": "long/short balanced (net bias -0.20)",
+     "name": "market_neutral",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 92 markets",
+     "evidence": "2000 fills across 87 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -3044,176 +3086,176 @@
     "components": {
      "activity": 0.8474,
      "capital_scale": 1.0,
-     "diversification": 0.773,
-     "realized_performance": 1.0,
+     "diversification": 0.878,
+     "realized_performance": 0.8075,
      "risk_control": 1.0
     },
-    "concentration": 0.454,
-    "equity": 29656834.27,
+    "concentration": 0.244,
+    "equity": 30884890.8,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 1.955,
-    "net_bias": -0.708,
-    "notional": 57964586.2,
+    "leverage": 2.146,
+    "net_bias": -0.198,
+    "notional": 66270720.62,
     "position_count": 86,
     "positions": [
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "direction": "short",
-      "entry_px": 1581.49,
-      "leverage": 15.0,
-      "leverage_type": "cross",
-      "liquidation_px": 3119.2173005407,
-      "notional": 26316360.18921,
-      "roe": 0.3148322551,
-      "size": -16996.9387,
-      "unrealized_pnl": 564190.969222
-     },
-     {
-      "coin": "SOL",
-      "direction": "short",
-      "entry_px": 67.0891,
+      "entry_px": 45029.5,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 314.4045312058,
-      "notional": 6580436.78859,
-      "roe": 1.3952026252,
-      "size": -105440.51,
-      "unrealized_pnl": 493477.166003
+      "liquidation_px": 119515.2979670448,
+      "notional": 16140846.983176,
+      "roe": 0.5308109385,
+      "size": -368.22329,
+      "unrealized_pnl": 440066.512656
+     },
+     {
+      "coin": "ETH",
+      "direction": "long",
+      "entry_px": 1391.11,
+      "leverage": 15.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 15925527.874012,
+      "roe": -0.2170478281,
+      "size": 11616.0788,
+      "unrealized_pnl": -233823.47421
      },
      {
       "coin": "HYPE",
       "direction": "short",
-      "entry_px": 62.9445,
+      "entry_px": 60.7978,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 608.6147806274,
-      "notional": 2945962.311424,
-      "roe": -0.0004863384,
-      "size": -46794.88,
-      "unrealized_pnl": -477.500807
+      "liquidation_px": 295.5779371549,
+      "notional": 6548162.210715,
+      "roe": 0.0891936785,
+      "size": -111004.05,
+      "unrealized_pnl": 200650.476247
      },
      {
-      "coin": "TRX",
-      "direction": "long",
-      "entry_px": 0.299788,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 1971792.5415,
-      "roe": -0.8835621877,
-      "size": 7214755.0,
-      "unrealized_pnl": -191105.491804
-     },
-     {
-      "coin": "VVV",
+      "coin": "SOL",
       "direction": "short",
-      "entry_px": 23.6051,
-      "leverage": 3.0,
-      "leverage_type": "cross",
-      "liquidation_px": 306.503198771,
-      "notional": 1819742.5103,
-      "roe": 0.1830332784,
-      "size": -82099.82,
-      "unrealized_pnl": 118238.328796
-     },
-     {
-      "coin": "BTC",
-      "direction": "long",
-      "entry_px": 48976.7,
+      "entry_px": 56.7689,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 1285771.18488,
-      "roe": 0.0825779594,
-      "size": 26.14472,
-      "unrealized_pnl": 5286.9886
-     },
-     {
-      "coin": "DOGE",
-      "direction": "short",
-      "entry_px": 0.056675,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 1.2957048823,
-      "notional": 1116598.56447,
-      "roe": 0.4512847799,
-      "size": -20632665.0,
-      "unrealized_pnl": 52771.909712
+      "liquidation_px": 435.2850567821,
+      "notional": 4023297.066775,
+      "roe": 0.4447552322,
+      "size": -72483.35,
+      "unrealized_pnl": 91503.964398
      },
      {
       "coin": "ZEC",
       "direction": "short",
-      "entry_px": 933.5721,
+      "entry_px": 901.2744,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 22937.0101751739,
-      "notional": 1098261.633,
-      "roe": -0.049957845,
-      "size": -1164.77,
-      "unrealized_pnl": -10864.800482
+      "liquidation_px": 9618.9416123663,
+      "notional": 2487999.51,
+      "roe": 0.4114977216,
+      "size": -3008.1,
+      "unrealized_pnl": 223124.250071
      },
      {
-      "coin": "SUI",
+      "coin": "TRX",
       "direction": "long",
-      "entry_px": 0.64191,
+      "entry_px": 0.293912,
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 1097426.565459,
-      "roe": -0.5122770878,
-      "size": 1801925.3,
-      "unrealized_pnl": -59254.100294
-     },
-     {
-      "coin": "PAXG",
-      "direction": "long",
-      "entry_px": 3655.421,
-      "leverage": 5.0,
-      "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 1028760.2507,
-      "roe": 0.1234854034,
-      "size": 274.651,
-      "unrealized_pnl": 24795.01054
+      "notional": 2196549.16572,
+      "roe": -0.9901809837,
+      "size": 8294812.0,
+      "unrealized_pnl": -241401.210146
      },
      {
       "coin": "PUMP",
       "direction": "short",
-      "entry_px": 0.002641,
+      "entry_px": 0.002178,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 0.0696069754,
-      "notional": 959759.124814,
-      "roe": 0.1464664597,
-      "size": -381917678.0,
-      "unrealized_pnl": 49262.613947
+      "liquidation_px": 0.0334586347,
+      "notional": 1815516.079853,
+      "roe": 0.0435307055,
+      "size": -845605999.0,
+      "unrealized_pnl": 26731.444849
      },
      {
-      "coin": "XPL",
+      "coin": "NEAR",
+      "direction": "long",
+      "entry_px": 2.78797,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 1676458.57357,
+      "roe": -0.201119721,
+      "size": 613660.3,
+      "unrealized_pnl": -34408.919279
+     },
+     {
+      "coin": "VVV",
       "direction": "short",
-      "entry_px": 0.04582,
+      "entry_px": 23.4272,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": 320.693413085,
+      "notional": 1672851.56447,
+      "roe": 0.3432271253,
+      "size": -80631.01,
+      "unrealized_pnl": 216114.835758
+     },
+     {
+      "coin": "PAXG",
+      "direction": "long",
+      "entry_px": 3666.881,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 1.2775022584,
-      "notional": 921978.900864,
-      "roe": 0.0135540279,
-      "size": -20176359.0,
-      "unrealized_pnl": 2506.099105
+      "liquidation_px": null,
+      "notional": 997042.1241,
+      "roe": 0.1366541538,
+      "size": 264.671,
+      "unrealized_pnl": 26525.038215
+     },
+     {
+      "coin": "SUI",
+      "direction": "long",
+      "entry_px": 0.63016,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 940440.1788,
+      "roe": -1.4461080384,
+      "size": 1744657.5,
+      "unrealized_pnl": -158989.394341
+     },
+     {
+      "coin": "LIT",
+      "direction": "long",
+      "entry_px": 1.805434,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 821387.7752,
+      "roe": 0.3322722614,
+      "size": 409588.0,
+      "unrealized_pnl": 81903.383691
      }
     ],
-    "realized_pnl": 114683.46,
-    "smart_score": 93.5,
+    "realized_pnl": 103248.79,
+    "smart_score": 90.3,
     "tier": "elite",
     "top_coins": [
-     "BTC",
-     "@142",
      "@272",
-     "SOL",
-     "HYPE"
+     "@188",
+     "XPL",
+     "PENGU",
+     "BTC"
     ],
-    "unrealized_pnl": 1826001.82,
-    "win_rate": 0.7097
+    "unrealized_pnl": 1940549.73,
+    "win_rate": 0.369
    },
    "resolved": true,
    "source": null
@@ -3237,20 +3279,20 @@
      "source": "curated"
     },
     {
-     "confidence": 0.91,
-     "evidence": "91% of notional in one market (BTC)",
+     "confidence": 0.92,
+     "evidence": "92% of notional in one market (BTC)",
      "name": "concentrated",
      "source": "observed"
     },
     {
-     "confidence": 0.82,
-     "evidence": "82% of gross notional is long",
+     "confidence": 0.84,
+     "evidence": "84% of gross notional is long",
      "name": "long_bias",
      "source": "observed"
     },
     {
      "confidence": 0.7,
-     "evidence": "$-30,820 realized over 988 closes",
+     "evidence": "$-159,770 realized over 1061 closes",
      "name": "unprofitable",
      "source": "observed"
     }
@@ -3260,32 +3302,32 @@
    "notes": "Leaderboard snapshot: account value $208,600; unrealized PnL $533",
    "observed": {
     "components": {
-     "activity": 0.6931,
-     "capital_scale": 0.812,
-     "diversification": 0.1695,
-     "realized_performance": 0.2227,
+     "activity": 0.7171,
+     "capital_scale": 0.8167,
+     "diversification": 0.165,
+     "realized_performance": 0.0016,
      "risk_control": 1.0
     },
-    "concentration": 0.911,
-    "equity": 482972.89,
+    "concentration": 0.92,
+    "equity": 520962.28,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 4.053,
-    "net_bias": 0.823,
-    "notional": 1957470.72,
+    "leverage": 3.702,
+    "net_bias": 0.841,
+    "notional": 1928424.7,
     "position_count": 4,
     "positions": [
      {
       "coin": "BTC",
       "direction": "long",
-      "entry_px": 50306.3,
+      "entry_px": 47927.7,
       "leverage": 40.0,
       "leverage_type": "cross",
-      "liquidation_px": 36414.6391543627,
-      "notional": 1783613.64441,
-      "roe": -0.8964006505,
-      "size": 36.26779,
-      "unrealized_pnl": -40887.091154
+      "liquidation_px": 31435.4268322131,
+      "notional": 1774490.153792,
+      "roe": -3.416258067,
+      "size": 40.48168,
+      "unrealized_pnl": -165705.20079
      },
      {
       "coin": "ETH",
@@ -3293,11 +3335,11 @@
       "entry_px": 2078.3,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 5561.6242385193,
-      "notional": 172905.16386,
-      "roe": 5.1003847612,
+      "liquidation_px": 5722.3832151043,
+      "notional": 153104.211458,
+      "roe": 6.8066760342,
       "size": -111.6742,
-      "unrealized_pnl": 59188.297734
+      "unrealized_pnl": 78989.250136
      },
      {
       "coin": "ZEC",
@@ -3306,10 +3348,10 @@
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 480.879,
-      "roe": -2.4635777085,
+      "notional": 421.821,
+      "roe": -3.3891453205,
       "size": 0.51,
-      "unrealized_pnl": -157.194321
+      "unrealized_pnl": -216.252321
      },
      {
       "coin": "XMR",
@@ -3318,20 +3360,20 @@
       "leverage": 5.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 471.02902,
-      "roe": -1.3119520219,
+      "notional": 408.51552,
+      "roe": -1.8014182278,
       "size": 1.484,
-      "unrealized_pnl": -167.5595
+      "unrealized_pnl": -230.073
      }
     ],
-    "realized_pnl": -30820.28,
-    "smart_score": 57.3,
+    "realized_pnl": -159770.11,
+    "smart_score": 52.3,
     "tier": "candidate",
     "top_coins": [
      "BTC"
     ],
-    "unrealized_pnl": 17976.45,
-    "win_rate": 0.2672
+    "unrealized_pnl": -87162.28,
+    "win_rate": 0.0019
    },
    "resolved": true,
    "source": null
@@ -3355,8 +3397,20 @@
      "source": "curated"
     },
     {
+     "confidence": 0.7,
+     "evidence": "long/short balanced (net bias -0.15)",
+     "name": "market_neutral",
+     "source": "observed"
+    },
+    {
+     "confidence": 0.7,
+     "evidence": "$-198 realized over 982 closes",
+     "name": "unprofitable",
+     "source": "observed"
+    },
+    {
      "confidence": 0.6,
-     "evidence": "2000 fills across 26 markets",
+     "evidence": "2000 fills across 27 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -3367,177 +3421,177 @@
    "observed": {
     "components": {
      "activity": 0.8474,
-     "capital_scale": 0.7833,
-     "diversification": 0.7155,
-     "realized_performance": 0.9263,
+     "capital_scale": 0.7789,
+     "diversification": 0.7265,
+     "realized_performance": 0.3734,
      "risk_control": 1.0
     },
-    "concentration": 0.569,
-    "equity": 304026.24,
+    "concentration": 0.547,
+    "equity": 283545.25,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 1.314,
-    "net_bias": -0.725,
-    "notional": 399469.81,
+    "leverage": 1.284,
+    "net_bias": -0.154,
+    "notional": 364019.26,
     "position_count": 35,
     "positions": [
      {
       "coin": "BTC",
       "direction": "short",
-      "entry_px": 49332.4,
+      "entry_px": 43726.9,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 111096.7644964973,
-      "notional": 227141.57193,
-      "roe": 0.0093288227,
-      "size": -4.61867,
-      "unrealized_pnl": 708.524387
+      "liquidation_px": 102494.7640392774,
+      "notional": 199238.74124,
+      "roe": -0.0059021285,
+      "size": -4.54748,
+      "unrealized_pnl": -391.207899
      },
      {
       "coin": "ZEC",
-      "direction": "short",
-      "entry_px": 944.6639,
-      "leverage": 3.0,
-      "leverage_type": "cross",
-      "liquidation_px": 4887.4605964676,
-      "notional": 65918.139,
-      "roe": 0.0056018475,
-      "size": -69.91,
-      "unrealized_pnl": 123.318056
-     },
-     {
-      "coin": "ETH",
-      "direction": "short",
-      "entry_px": 1549.57,
-      "leverage": 3.0,
-      "leverage_type": "cross",
-      "liquidation_px": 15962.3662010597,
-      "notional": 30492.68469,
-      "roe": 0.0024616874,
-      "size": -19.6943,
-      "unrealized_pnl": 25.041701
-     },
-     {
-      "coin": "MEME",
       "direction": "long",
-      "entry_px": 0.000376,
+      "entry_px": 826.4031,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 13726.166136,
-      "roe": -0.0060058656,
-      "size": 36505761.0,
-      "unrealized_pnl": -27.534292
+      "notional": 64479.282,
+      "roe": 0.0036187305,
+      "size": 77.93,
+      "unrealized_pnl": 77.684009
      },
      {
       "coin": "HYPE",
-      "direction": "short",
-      "entry_px": 63.0468,
-      "leverage": 3.0,
-      "leverage_type": "cross",
-      "liquidation_px": 1429.2064413916,
-      "notional": 12706.796832,
-      "roe": 0.0043805335,
-      "size": -201.84,
-      "unrealized_pnl": 18.581315
-     },
-     {
-      "coin": "STABLE",
       "direction": "long",
-      "entry_px": 0.023162,
+      "entry_px": 58.9619,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 12230.545216,
-      "roe": -0.1235720091,
-      "size": 550727.0,
-      "unrealized_pnl": -525.42704
+      "notional": 35874.36,
+      "roe": 0.0019381471,
+      "size": 608.04,
+      "unrealized_pnl": 23.161632
      },
      {
       "coin": "SOL",
       "direction": "long",
-      "entry_px": 62.3525,
+      "entry_px": 55.4578,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 7253.17398,
-      "roe": 0.0027172511,
-      "size": 116.22,
-      "unrealized_pnl": 6.56362
+      "notional": 18523.01248,
+      "roe": 0.0021731576,
+      "size": 333.76,
+      "unrealized_pnl": 13.408096
      },
      {
       "coin": "APE",
       "direction": "long",
-      "entry_px": 0.04309,
+      "entry_px": 0.03535,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 5466.96286,
-      "roe": -0.0695423482,
-      "size": 129856.6,
-      "unrealized_pnl": -129.735857
+      "notional": 13595.55344,
+      "roe": -0.0001339399,
+      "size": 384598.4,
+      "unrealized_pnl": -0.607023
+     },
+     {
+      "coin": "MEME",
+      "direction": "long",
+      "entry_px": 0.000333,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 7714.765224,
+      "roe": -0.0664064482,
+      "size": 23664924.0,
+      "unrealized_pnl": -174.635698
      },
      {
       "coin": "INIT",
       "direction": "long",
-      "entry_px": 0.114845,
+      "entry_px": 0.112888,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 3187.41491,
-      "roe": -0.0634916621,
-      "size": 28354.0,
-      "unrealized_pnl": -68.916634
+      "notional": 3646.62525,
+      "roe": -0.1971431113,
+      "size": 34575.0,
+      "unrealized_pnl": -256.490815
      },
      {
-      "coin": "PUMP",
+      "coin": "VVV",
       "direction": "long",
-      "entry_px": 0.002522,
+      "entry_px": 20.7117,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 2359.015925,
-      "roe": -0.0107057891,
-      "size": 938725.0,
-      "unrealized_pnl": -8.448525
+      "notional": 3629.6344,
+      "roe": 0.0062622335,
+      "size": 174.88,
+      "unrealized_pnl": 7.560757
      },
      {
-      "coin": "PAXG",
+      "coin": "WLFI",
       "direction": "long",
-      "entry_px": 3743.664,
+      "entry_px": 0.007946,
       "leverage": 3.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 2337.3168,
-      "roe": 0.0016307716,
-      "size": 0.624,
-      "unrealized_pnl": 1.269853
+      "notional": 3124.464624,
+      "roe": -0.0130956613,
+      "size": 394902.0,
+      "unrealized_pnl": -13.698775
+     },
+     {
+      "coin": "SKR",
+      "direction": "short",
+      "entry_px": 0.008321,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": 0.6898201768,
+      "notional": 2520.582687,
+      "roe": 0.3225215973,
+      "size": -339381.0,
+      "unrealized_pnl": 303.622376
+     },
+     {
+      "coin": "STABLE",
+      "direction": "long",
+      "entry_px": 0.017119,
+      "leverage": 3.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 1514.74043,
+      "roe": -0.0437357445,
+      "size": 89789.0,
+      "unrealized_pnl": -22.409465
      },
      {
       "coin": "TAO",
       "direction": "short",
-      "entry_px": 161.856,
+      "entry_px": 138.722,
       "leverage": 3.0,
       "leverage_type": "cross",
-      "liquidation_px": 22297.0261816959,
-      "notional": 1926.74184,
-      "roe": -0.0030376125,
-      "size": -11.892,
-      "unrealized_pnl": -1.948925
+      "liquidation_px": 23736.7557375174,
+      "notional": 1448.776665,
+      "roe": -0.0099955026,
+      "size": -10.409,
+      "unrealized_pnl": -4.811054
      }
     ],
-    "realized_pnl": 1517.75,
-    "smart_score": 85.4,
-    "tier": "elite",
+    "realized_pnl": -198.16,
+    "smart_score": 71.7,
+    "tier": "watch",
     "top_coins": [
      "ZEC",
      "HYPE",
+     "BTC",
      "SOL",
-     "ETH",
-     "BTC"
+     "ETH"
     ],
-    "unrealized_pnl": 153.26,
-    "win_rate": 0.5115
+    "unrealized_pnl": -423.08,
+    "win_rate": 0.4481
    },
    "resolved": true,
    "source": null
@@ -3561,20 +3615,20 @@
      "source": "curated"
     },
     {
-     "confidence": 0.97,
-     "evidence": "97% of gross notional is short",
+     "confidence": 0.98,
+     "evidence": "98% of gross notional is short",
      "name": "short_bias",
      "source": "observed"
     },
     {
-     "confidence": 0.7,
-     "evidence": "$-514 realized over 1418 closes",
-     "name": "unprofitable",
+     "confidence": 0.87,
+     "evidence": "87% win rate over 1096 closes, $99,666 realized",
+     "name": "smart_money",
      "source": "observed"
     },
     {
      "confidence": 0.6,
-     "evidence": "2000 fills across 48 markets",
+     "evidence": "2000 fills across 58 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -3584,68 +3638,68 @@
    "notes": "Leaderboard snapshot: account value $19,520,000; unrealized PnL $-1,090,000",
    "observed": {
     "components": {
-     "activity": 0.7925,
+     "activity": 0.8172,
      "capital_scale": 1.0,
-     "diversification": 0.669,
-     "realized_performance": 0.305,
+     "diversification": 0.6305,
+     "realized_performance": 1.0,
      "risk_control": 1.0
     },
-    "concentration": 0.662,
-    "equity": 17013566.67,
+    "concentration": 0.739,
+    "equity": 21554410.92,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 4.365,
-    "net_bias": -0.967,
-    "notional": 74259947.9,
+    "leverage": 3.952,
+    "net_bias": -0.979,
+    "notional": 85173760.12,
     "position_count": 22,
     "positions": [
      {
       "coin": "BTC",
       "direction": "short",
-      "entry_px": 56681.2,
+      "entry_px": 53892.2,
       "leverage": 25.0,
       "leverage_type": "cross",
-      "liquidation_px": 64711.3180365808,
-      "notional": 49172775.71832,
-      "roe": 3.3036849609,
-      "size": -999.62952,
-      "unrealized_pnl": 7487509.253613
+      "liquidation_px": 57675.1236083132,
+      "notional": 62951942.3225,
+      "roe": 4.6756378201,
+      "size": -1436.8325,
+      "unrealized_pnl": 14482151.014926
      },
      {
       "coin": "ETH",
       "direction": "short",
-      "entry_px": 1585.19,
+      "entry_px": 1574.11,
       "leverage": 25.0,
       "leverage_type": "cross",
-      "liquidation_px": 4109.4281753587,
-      "notional": 9318872.39568,
-      "roe": 0.5676093603,
-      "size": -6015.2804,
-      "unrealized_pnl": 216494.54108
+      "liquidation_px": 4679.372263948,
+      "notional": 8191515.19396,
+      "roe": 3.2290259977,
+      "size": -5975.7187,
+      "unrealized_pnl": 1214948.652241
      },
      {
       "coin": "SOL",
       "direction": "short",
-      "entry_px": 72.2288,
+      "entry_px": 71.9902,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 181.0185533839,
-      "notional": 8068311.49088,
-      "roe": 2.7127236166,
-      "size": -129233.59,
-      "unrealized_pnl": 1266081.402407
+      "liquidation_px": 207.2863745847,
+      "notional": 7193593.59706,
+      "roe": 4.5818093828,
+      "size": -129618.97,
+      "unrealized_pnl": 2137713.526693
      },
      {
       "coin": "XRP",
       "direction": "short",
-      "entry_px": 0.919213,
+      "entry_px": 0.901168,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 4.0632718822,
-      "notional": 3638793.3951,
-      "roe": 3.0365786875,
-      "size": -4667214.0,
-      "unrealized_pnl": 651371.104227
+      "liquidation_px": 4.5733960818,
+      "notional": 3642770.56416,
+      "roe": 4.1432460436,
+      "size": -5098492.0,
+      "unrealized_pnl": 951827.515859
      },
      {
       "coin": "NEAR",
@@ -3653,109 +3707,109 @@
       "entry_px": 5.0111,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 49.91512463,
-      "notional": 1012248.72441,
-      "roe": 3.687422396,
+      "liquidation_px": 62.7404068931,
+      "notional": 874233.7164,
+      "roe": 4.548110513,
       "size": -319997.7,
-      "unrealized_pnl": 591293.897808
+      "unrealized_pnl": 729308.905818
      },
      {
       "coin": "BNB",
       "direction": "long",
-      "entry_px": 669.702,
+      "entry_px": 666.473,
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 636474.45663,
-      "roe": -2.7865000064,
-      "size": 1317.507,
-      "unrealized_pnl": -245863.461427
+      "notional": 555965.7404,
+      "roe": -3.6404041248,
+      "size": 1311.704,
+      "unrealized_pnl": -318249.777861
      },
      {
       "coin": "LINK",
       "direction": "short",
-      "entry_px": 11.45241,
+      "entry_px": 11.4097,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 208.8957062471,
-      "notional": 613596.79986,
-      "roe": 2.8135671933,
-      "size": -74554.3,
-      "unrealized_pnl": 240229.870984
-     },
-     {
-      "coin": "ZEC",
-      "direction": "short",
-      "entry_px": 922.9411,
-      "leverage": 10.0,
-      "leverage_type": "cross",
-      "liquidation_px": 25235.3129429229,
-      "notional": 580691.1235,
-      "roe": -0.2163612615,
-      "size": -615.85,
-      "unrealized_pnl": -12297.829021
+      "liquidation_px": 262.1661349631,
+      "notional": 549136.92582,
+      "roe": 3.6129837358,
+      "size": -75354.3,
+      "unrealized_pnl": 310633.745024
      },
      {
       "coin": "AAVE",
       "direction": "short",
-      "entry_px": 112.8946,
+      "entry_px": 110.6086,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 3803.5021912354,
-      "notional": 350141.3682,
-      "roe": 2.29520767,
-      "size": -4025.4,
-      "unrealized_pnl": 104304.842943
+      "liquidation_px": 4545.6389396042,
+      "notional": 316310.547,
+      "roe": 3.3413900955,
+      "size": -4294.78,
+      "unrealized_pnl": 158729.366041
      },
      {
-      "coin": "HYPE",
-      "direction": "long",
-      "entry_px": 62.731,
+      "coin": "ZEC",
+      "direction": "short",
+      "entry_px": 904.0397,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": null,
-      "notional": 142127.63916,
-      "roe": 0.0369828826,
-      "size": 2257.32,
-      "unrealized_pnl": 523.692215
+      "liquidation_px": 53789.5902107692,
+      "notional": 300048.336,
+      "roe": 0.847747853,
+      "size": -362.64,
+      "unrealized_pnl": 27792.649126
      },
      {
       "coin": "HBAR",
       "direction": "short",
-      "entry_px": 0.057947,
+      "entry_px": 0.057742,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 5.3517473351,
-      "notional": 125753.39892,
-      "roe": 0.9690972515,
-      "size": -2691870.0,
-      "unrealized_pnl": 30233.245718
+      "liquidation_px": 6.753673756,
+      "notional": 116959.55031,
+      "roe": 1.2927944631,
+      "size": -2731870.0,
+      "unrealized_pnl": 40786.694328
      },
      {
       "coin": "ENA",
       "direction": "long",
-      "entry_px": 0.098465,
+      "entry_px": 0.095918,
       "leverage": 10.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 97957.19054,
-      "roe": -0.3377167603,
-      "size": 1029611.0,
-      "unrealized_pnl": -3423.806177
+      "notional": 86564.439936,
+      "roe": -1.4027414424,
+      "size": 1049724.0,
+      "unrealized_pnl": -14123.982258
+     },
+     {
+      "coin": "AVAX",
+      "direction": "long",
+      "entry_px": 6.3194,
+      "leverage": 10.0,
+      "leverage_type": "cross",
+      "liquidation_px": null,
+      "notional": 75557.151664,
+      "roe": -1.6555444235,
+      "size": 14328.52,
+      "unrealized_pnl": -14990.579067
      }
     ],
-    "realized_pnl": -513.51,
-    "smart_score": 73.5,
-    "tier": "watch",
+    "realized_pnl": 99666.04,
+    "smart_score": 90.8,
+    "tier": "elite",
     "top_coins": [
-     "xyz:SKHX",
-     "xyz:EWY",
      "xyz:ANT",
      "BTC",
-     "ZEC"
+     "XRP",
+     "xyz:INTC",
+     "xyz:MU"
     ],
-    "unrealized_pnl": 10303839.34,
-    "win_rate": 0.366
+    "unrealized_pnl": 19682429.61,
+    "win_rate": 0.8659
    },
    "resolved": true,
    "source": null
@@ -3779,20 +3833,14 @@
      "source": "curated"
     },
     {
-     "confidence": 0.84,
-     "evidence": "84% of gross notional is short",
+     "confidence": 0.86,
+     "evidence": "86% of gross notional is short",
      "name": "short_bias",
      "source": "observed"
     },
     {
-     "confidence": 0.7,
-     "evidence": "$-6,575 realized over 1216 closes",
-     "name": "unprofitable",
-     "source": "observed"
-    },
-    {
      "confidence": 0.6,
-     "evidence": "2000 fills across 38 markets",
+     "evidence": "2000 fills across 41 markets",
      "name": "market_maker",
      "source": "observed"
     }
@@ -3802,104 +3850,104 @@
    "notes": "Leaderboard snapshot: account value $26,660,000; unrealized PnL $329,600. Also listed by bizyugoscan on 2026-09-09 - two independent sources naming the same account",
    "observed": {
     "components": {
-     "activity": 0.8362,
+     "activity": 0.7395,
      "capital_scale": 1.0,
-     "diversification": 0.8085,
-     "realized_performance": 0.3618,
+     "diversification": 0.7925,
+     "realized_performance": 0.948,
      "risk_control": 1.0
     },
-    "concentration": 0.383,
-    "equity": 37001932.0,
+    "concentration": 0.415,
+    "equity": 42139361.06,
     "fill_count": 2000,
     "kind": "perps",
-    "leverage": 1.244,
-    "net_bias": -0.843,
-    "notional": 46036291.07,
+    "leverage": 1.099,
+    "net_bias": -0.858,
+    "notional": 46294341.94,
     "position_count": 8,
     "positions": [
      {
       "coin": "BTC",
       "direction": "short",
-      "entry_px": 52906.3,
+      "entry_px": 51651.3,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 148404.7749438379,
-      "notional": 17613931.06593,
-      "roe": 1.4044930827,
-      "size": -358.07223,
-      "unrealized_pnl": 1330356.00756
+      "liquidation_px": 136447.9276736598,
+      "notional": 19201011.76147,
+      "roe": 3.0350973548,
+      "size": -438.24919,
+      "unrealized_pnl": 3435147.328847
      },
      {
       "coin": "ETH",
       "direction": "short",
-      "entry_px": 1581.59,
+      "entry_px": 1578.99,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 4755.2121726122,
-      "notional": 17040400.45788,
-      "roe": 0.4096151623,
-      "size": -10999.4839,
-      "unrealized_pnl": 356297.564153
+      "liquidation_px": 4881.7618169092,
+      "notional": 15733985.23764,
+      "roe": 2.6370548175,
+      "size": -11477.9583,
+      "unrealized_pnl": 2389651.129676
      },
      {
       "coin": "NEAR",
       "direction": "short",
-      "entry_px": 3.246,
+      "entry_px": 3.24106,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 32.2387733456,
-      "notional": 3638523.82432,
-      "roe": 0.2547755632,
-      "size": -1150230.4,
-      "unrealized_pnl": 95124.22856
+      "liquidation_px": 31.8197919168,
+      "notional": 3579786.5904,
+      "roe": 1.5706673834,
+      "size": -1310317.2,
+      "unrealized_pnl": 667034.306604
      },
      {
       "coin": "XRP",
       "direction": "long",
-      "entry_px": 0.960495,
+      "entry_px": 0.959943,
       "leverage": 20.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 3296255.7269,
-      "roe": -3.7656720914,
-      "size": 4227866.0,
-      "unrealized_pnl": -764590.826718
+      "notional": 2973892.25016,
+      "roe": -5.1141260174,
+      "size": 4162317.0,
+      "unrealized_pnl": -1021697.466149
      },
      {
       "coin": "HYPE",
       "direction": "short",
-      "entry_px": 63.5316,
+      "entry_px": 63.4571,
       "leverage": 5.0,
       "leverage_type": "cross",
-      "liquidation_px": 1086.2299097648,
-      "notional": 2062232.17604,
-      "roe": 0.0447560178,
-      "size": -32753.08,
-      "unrealized_pnl": 18626.186798
+      "liquidation_px": 1005.6831288807,
+      "notional": 2378790.32,
+      "roe": 0.3511972433,
+      "size": -40318.48,
+      "unrealized_pnl": 179707.474482
      },
      {
       "coin": "ZEC",
       "direction": "short",
-      "entry_px": 887.9292,
+      "entry_px": 908.6463,
       "leverage": 10.0,
       "leverage_type": "cross",
-      "liquidation_px": 22879.5683298072,
-      "notional": 1441803.681,
-      "roe": -0.6192016671,
-      "size": -1529.1,
-      "unrealized_pnl": -84071.031981
+      "liquidation_px": 21112.0375939011,
+      "notional": 1558407.9,
+      "roe": 0.8941468337,
+      "size": -1883.5,
+      "unrealized_pnl": 153027.449924
      },
      {
       "coin": "SOL",
       "direction": "short",
-      "entry_px": 64.786,
+      "entry_px": 64.7535,
       "leverage": 20.0,
       "leverage_type": "cross",
-      "liquidation_px": 3593.7164890689,
-      "notional": 620423.61888,
-      "roe": 0.7267189532,
-      "size": -9937.59,
-      "unrealized_pnl": 23393.71287
+      "liquidation_px": 4147.2436590577,
+      "notional": 543920.91354,
+      "roe": 2.8586961919,
+      "size": -9800.73,
+      "unrealized_pnl": 90710.990344
      },
      {
       "coin": "PAXG",
@@ -3908,24 +3956,24 @@
       "leverage": 8.0,
       "leverage_type": "cross",
       "liquidation_px": null,
-      "notional": 322720.5227,
-      "roe": -0.6760675935,
+      "notional": 324546.9663,
+      "roe": -0.6346176437,
       "size": 86.153,
-      "unrealized_pnl": -29790.128451
+      "unrealized_pnl": -27963.684851
      }
     ],
-    "realized_pnl": -6574.78,
-    "smart_score": 77.9,
-    "tier": "watch",
+    "realized_pnl": 242459.47,
+    "smart_score": 90.4,
+    "tier": "elite",
     "top_coins": [
-     "xyz:GOOGL",
-     "xyz:ANT",
      "NEAR",
-     "xyz:BRENTOIL",
-     "xyz:NATGAS"
+     "BTC",
+     "xyz:XYZ100",
+     "xyz:SP500",
+     "HYPE"
     ],
-    "unrealized_pnl": 945345.71,
-    "win_rate": 0.4342
+    "unrealized_pnl": 5865617.53,
+    "win_rate": 0.5376
    },
    "resolved": true,
    "source": null
